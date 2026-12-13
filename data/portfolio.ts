@@ -99,6 +99,13 @@ export const portfolioData = {
       category: "Web Development",
     },
     {
+      title: "AI Document Intelligence",
+      description: "AI-powered platform for invoices and receipts. Ingests PDFs, scans, images and spreadsheets with OCR, extracts structured data using Gemini, validates it and flags issues for human review, then offers hybrid keyword and semantic search plus cited Q&A. Built with FastAPI, Celery, Redis, PostgreSQL with pgvector, and Next.js.",
+      image: "https://raw.githubusercontent.com/MdAshiqurRahmanZayed/ai-document-intelligence/main/docs/images/document-detail.jpg",
+      link: "https://github.com/MdAshiqurRahmanZayed/ai-document-intelligence",
+      category: "Web Development, AI",
+    },
+    {
       title: "Job-Portal",
       description: "Developed an online job portal to streamline the job search and hiring process, facilitating connections between job seekers and employers. Key features include job search filters, user profiles, job application tracking, and job posting management.",
       image: "https://raw.githubusercontent.com/MdAshiqurRahmanZayed/Job-Portal/refs/heads/main/screenshot/main.png",
